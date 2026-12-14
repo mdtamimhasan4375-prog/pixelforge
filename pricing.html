@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing & Quote Builder — PixelForge Studio</title>
+<meta name="description" content="Transparent agency pricing with a live quote builder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ccff00'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='monospace' font-weight='bold'>P</text></svg>">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">P/</span>Pixel<em>Forge</em></a>
+<nav id="mainNav">
+<a href="work.html">Work</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a>
+<a href="about.html">Studio</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a>
+</nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">☀</button>
+<span id="authSlot"></span>
+<button class="burger" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+
+<main><div class="wrap page-hero">
+<p class="mono acid">Pricing</p><h1>No fog.<br>Just numbers.</h1>
+<p>Pick a package tier, then build an exact quote below. The estimate you see is the estimate we honor — fixed scope, milestone payments.</p></div>
+<section style="padding-top:48px"><div class="wrap">
+<div class="plans">
+<div class="plan"><span class="mono" style="color:var(--muted)">Launch</span><div class="price">$4,500<small> from</small></div>
+<p style="color:var(--muted)">For new brands and first websites that need to look established from day one.</p>
+<ul><li>One core service</li><li>2 creative routes</li><li>Weekly previews</li><li>Launch in 4–6 weeks</li><li>30 days post-launch support</li></ul>
+<button class="btn ghost" type="button" data-plan="Launch">Build a Launch quote</button></div>
+<div class="plan featured"><span class="badge">Most popular</span><div class="price">$12,000<small> from</small></div>
+<p style="color:var(--muted)">For growing companies ready to turn their site and brand into a revenue channel.</p>
+<ul><li>Up to 3 combined services</li><li>3 creative routes + testing</li><li>Shared Slack channel</li><li>CRO experiment roadmap</li><li>90 days post-launch support</li></ul>
+<button class="btn" type="button" data-plan="Growth">Build a Growth quote</button></div>
+<div class="plan"><span class="mono" style="color:var(--muted)">Scale</span><div class="price">$28,000<small> from</small></div>
+<p style="color:var(--muted)">For funded teams who need a full design-and-growth department, embedded.</p>
+<ul><li>Unlimited service mix</li><li>Dedicated pod of 4</li><li>Daily standups</li><li>Growth experiments monthly</li><li>12-month care plan included</li></ul>
+<button class="btn ghost" type="button" data-plan="Scale">Build a Scale quote</button></div>
+</div>
+
+<div id="quote" style="scroll-margin-top:110px;margin-top:84px">
+<div class="sec-head"><div><p class="mono acid">Quote builder</p><h2>Price your project<br>in 60 seconds</h2></div>
+<p>Select services, package and timeline. Submit the brief and a strategist replies within one business day with a fixed proposal.</p></div>
+<div class="quote-grid">
+<div class="panel">
+<h3 style="margin-bottom:18px">1 · What do you need?</h3>
+<div class="opt-grid" id="quoteServices"></div>
+<h3 style="margin:30px 0 18px">2 · Package & timeline</h3>
+<div class="opt-grid">
+<div class="field"><label for="quotePackage">Package tier</label>
+<select id="quotePackage"><option>Launch</option><option selected>Growth</option><option>Scale</option></select></div>
+<div class="field"><label for="quoteTimeline">Timeline</label>
+<select id="quoteTimeline"><option selected>Standard (6–8 weeks)</option><option>Fast-track (3–4 weeks)</option><option>Relaxed (10–12 weeks)</option></select></div>
+</div>
+<h3 style="margin:12px 0 18px">3 · Where do we send the proposal?</h3>
+<div class="opt-grid">
+<div class="field"><label for="quoteName">Your name</label><input id="quoteName" placeholder="Alex Rivera"><p class="err"></p></div>
+<div class="field"><label for="quoteEmail">Work email</label><input id="quoteEmail" type="email" placeholder="alex@company.com"><p class="err"></p></div>
+</div>
+<div class="field"><label for="quoteNotes">Anything we should know? (optional)</label>
+<textarea id="quoteNotes" rows="3" placeholder="Goals, deadlines, links to your current site…"></textarea></div>
+</div>
+<aside class="panel estimate">
+<p class="mono acid">Live estimate</p>
+<div class="row"><span>Services subtotal</span><b id="estBase" style="color:var(--text)">$0</b></div>
+<div class="row"><span>Package</span><b id="estPkg" style="color:var(--text)">Growth ×1.35</b></div>
+<div class="row"><span>Timeline factor</span><b id="estTime" style="color:var(--text)">×1</b></div>
+<div class="total"><span style="color:var(--muted)">Estimated investment</span><b id="estTotal">$0</b></div>
+<p style="color:var(--muted);font-size:.92rem">Or <b id="estMonthly" style="color:var(--text)">—</b> interest-free. Milestone billing: 30% to start, rest as we ship.</p>
+<button class="btn" id="quoteSubmit" type="button" style="width:100%;justify-content:center;margin-top:22px">Submit brief →</button>
+<p style="color:var(--muted);font-size:.85rem;margin-top:14px;text-align:center">No spam, no obligation. Logged-in clients can track briefs in their <a class="acid" href="dashboard.html">dashboard</a>.</p>
+</aside>
+</div></div>
+</div></section></main>
+
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="mark">P/</span>Pixel<em>Forge</em></a>
+<p style="color:var(--muted);margin-top:18px;max-width:320px">A digital agency forging brands, websites and growth engines for ambitious companies since 2017.</p>
+<p class="mono" style="margin-top:20px;color:var(--muted)">Austin · Berlin · Remote-first</p></div>
+<div><h4>Studio</h4><ul>
+<li><a href="work.html">Case studies</a></li><li><a href="about.html">About the team</a></li>
+<li><a href="insights.html">Insights</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+<div><h4>Services</h4><ul>
+<li><a href="services.html">Brand identity</a></li><li><a href="services.html">Web design</a></li>
+<li><a href="services.html">E-commerce</a></li><li><a href="pricing.html">Pricing & quotes</a></li></ul></div>
+<div><h4>The Forge Letter</h4>
+<p style="color:var(--muted);margin-bottom:16px">One practical growth email every second Tuesday. Read by 24,000 founders and marketers.</p>
+<form class="news-form"><input type="email" placeholder="you@company.com" aria-label="Email for newsletter"><button class="btn small" type="submit">Join</button></form>
+<p style="color:var(--muted);margin-top:18px">hello@pixelforge.studio<br>+1 (512) 555-0147</p></div>
+</div>
+<div class="foot-bottom"><span>© <span id="year">2026</span> PixelForge Studio LLC. All rights reserved.</span>
+<span><a href="faq.html">Privacy</a> · <a href="faq.html">Terms</a> · <a href="dashboard.html">Client dashboard</a></span></div>
+</div></footer>
+<script src="script.js"></script>
+</body></html>

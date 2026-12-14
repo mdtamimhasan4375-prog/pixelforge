@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — PixelForge Studio</title>
+<meta name="description" content="Contact PixelForge Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23ccff00'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='monospace' font-weight='bold'>P</text></svg>">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">P/</span>Pixel<em>Forge</em></a>
+<nav id="mainNav">
+<a href="work.html">Work</a><a href="services.html">Services</a><a href="pricing.html">Pricing</a>
+<a href="about.html">Studio</a><a href="insights.html">Insights</a><a href="contact.html">Contact</a>
+</nav>
+<div class="nav-actions">
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">☀</button>
+<span id="authSlot"></span>
+<button class="burger" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+
+<main><div class="wrap page-hero">
+<p class="mono acid">Contact</p><h1>Let's talk<br>numbers</h1>
+<p>Tell us about the project. A strategist — not a salesperson — replies within one business day.</p></div>
+<section style="padding-top:48px"><div class="wrap">
+<div class="two-col">
+<div class="panel"><h2 style="font-size:1.6rem;margin-bottom:22px">Send a message</h2>
+<form id="contactForm" novalidate>
+<div class="opt-grid">
+<div class="field"><label for="ctName">Your name</label><input id="ctName" placeholder="Alex Rivera"><p class="err"></p></div>
+<div class="field"><label for="ctEmail">Email</label><input id="ctEmail" type="email" placeholder="alex@company.com"><p class="err"></p></div>
+</div>
+<div class="field"><label for="ctTopic">I'm interested in</label>
+<select id="ctTopic"><option>Brand identity</option><option>Web design</option><option>E-commerce</option><option>Mobile app</option><option>Growth marketing</option><option>Something else</option></select></div>
+<div class="field"><label for="ctMsg">About your project</label>
+<textarea id="ctMsg" rows="6" placeholder="What are you building, where are you now, and what does success look like in 12 months?"></textarea><p class="err"></p></div>
+<button class="btn" type="submit">Send message →</button>
+</form></div>
+<div>
+<div class="panel" style="margin-bottom:20px"><h3 style="margin-bottom:14px">Studio</h3>
+<p style="color:var(--muted)">PixelForge Studio LLC<br>600 Congress Ave, Suite 1400<br>Austin, TX 78701</p>
+<p style="margin-top:16px">hello@pixelforge.studio<br>+1 (512) 555-0147</p>
+<p class="mono" style="margin-top:16px;color:var(--acid)">Mon–Fri · 9:00–18:00 CT</p></div>
+<img src="images/strategy.jpg" alt="Strategy session at PixelForge" style="border-radius:24px;height:300px;width:100%;object-fit:cover;border:1px solid var(--line)">
+<div class="panel" style="margin-top:20px"><h3 style="margin-bottom:10px">Prefer a price first?</h3>
+<p style="color:var(--muted)">Skip the call — build an exact quote in 60 seconds.</p>
+<p style="margin-top:16px"><a class="btn small" href="pricing.html#quote">Open quote builder →</a></p></div>
+</div></div></div></section></main>
+
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html"><span class="mark">P/</span>Pixel<em>Forge</em></a>
+<p style="color:var(--muted);margin-top:18px;max-width:320px">A digital agency forging brands, websites and growth engines for ambitious companies since 2017.</p>
+<p class="mono" style="margin-top:20px;color:var(--muted)">Austin · Berlin · Remote-first</p></div>
+<div><h4>Studio</h4><ul>
+<li><a href="work.html">Case studies</a></li><li><a href="about.html">About the team</a></li>
+<li><a href="insights.html">Insights</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+<div><h4>Services</h4><ul>
+<li><a href="services.html">Brand identity</a></li><li><a href="services.html">Web design</a></li>
+<li><a href="services.html">E-commerce</a></li><li><a href="pricing.html">Pricing & quotes</a></li></ul></div>
+<div><h4>The Forge Letter</h4>
+<p style="color:var(--muted);margin-bottom:16px">One practical growth email every second Tuesday. Read by 24,000 founders and marketers.</p>
+<form class="news-form"><input type="email" placeholder="you@company.com" aria-label="Email for newsletter"><button class="btn small" type="submit">Join</button></form>
+<p style="color:var(--muted);margin-top:18px">hello@pixelforge.studio<br>+1 (512) 555-0147</p></div>
+</div>
+<div class="foot-bottom"><span>© <span id="year">2026</span> PixelForge Studio LLC. All rights reserved.</span>
+<span><a href="faq.html">Privacy</a> · <a href="faq.html">Terms</a> · <a href="dashboard.html">Client dashboard</a></span></div>
+</div></footer>
+<script src="script.js"></script>
+</body></html>
